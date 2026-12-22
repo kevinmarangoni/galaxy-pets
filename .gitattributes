@@ -1,0 +1,4 @@
+*.rbxlx text eol=lf diff
+*.rbxl  binary
+*.luau  text eol=lf
+*.md    text eol=lf

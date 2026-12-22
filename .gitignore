@@ -1,0 +1,5 @@
+# arquivos temporários do Roblox Studio
+*.rbxl.lock
+*.rbxlx.lock
+*.lock
+*.bak
